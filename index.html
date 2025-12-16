@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍎 Fruits Gallery</h1>
+    <p>Search or shuffle fruits to explore</p>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search fruits..."
+        onkeyup="searchFruit()"
+    >
+    <br>
+    <button class="shuffle-btn" onclick="shuffleFruits()">Shuffle Fruits 🔀</button>
+</header>
+
+<main id="fruitContainer">
+    <div class="fruit-card" data-name="apple" onclick="openWiki('Apple')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg">
+        <h2>Apple</h2>
+    </div>
+
+    <div class="fruit-card" data-name="banana" onclick="openWiki('Banana')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg">
+        <h2>Banana</h2>
+    </div>
+
+    <div class="fruit-card" data-name="orange" onclick="openWiki('Orange_(fruit)')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg">
+        <h2>Orange</h2>
+    </div>
+
+    <div class="fruit-card" data-name="strawberry" onclick="openWiki('Strawberry')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg">
+        <h2>Strawberry</h2>
+    </div>
+
+    <div class="fruit-card" data-name="mango" onclick="openWiki('Mango')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg">
+        <h2>Mango</h2>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
